@@ -146,7 +146,7 @@ bash /root/setup.sh
 После успешной настройки сервера можно удалить локальные копии скриптов:
 
 ```bash
-rm -f /root/add-ssh-keys.sh /root/setup.sh /root/disable-password-auth.sh
+rm -f /root/add-ssh-keys.sh /root/setup.sh /root/disable-password-auth.sh /root/setup-swap.sh
 ```
 
 
