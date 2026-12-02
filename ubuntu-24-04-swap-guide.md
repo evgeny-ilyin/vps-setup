@@ -9,7 +9,7 @@
 Скачать и запустить скрипт:
 
 ```bash 
-wget -q https://raw.githubusercontent.com/evgeny-ilyin/vps-setup/main/add-ssh-keys.sh -O /root/add-ssh-keys.sh && bash /root/add-ssh-keys.sh
+wget -q https://raw.githubusercontent.com/evgeny-ilyin/vps-setup/main/setup-swap.sh -O /root/setup-swap.sh && bash /root/setup-swap.sh
 ```
 
 # Ручная установка
